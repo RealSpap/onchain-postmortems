@@ -43,6 +43,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent.parent
 INCIDENTS_DIR = REPO_ROOT / "incidents"
 README_PATH = REPO_ROOT / "README.md"
+ABOUT_PATH = REPO_ROOT / "docs" / "ABOUT.md"   # the five biggest losses and their "Full history" line moved here on 30/11
 INDEX_PATH = REPO_ROOT / "INDEX.md"
 CORRECTIONS_PATH = REPO_ROOT / "CORRECTIONS.md"
 LIMITS_PATH = REPO_ROOT / "docs" / "limits.md"  # the floor table lives here, not in the one-page README
@@ -601,7 +602,7 @@ def main() -> int:
         check_headline(readme_text, years, all_rows)
         check_corrections_count(readme_text, corrections_text)
         check_floors(limits_text, all_rows)
-        check_written_totals(readme_text, years, all_rows)
+        check_written_totals(readme_text + "\n" + (ABOUT_PATH.read_text(encoding="utf-8") if ABOUT_PATH.is_file() else ""), years, all_rows)
         check_registries()
     except ConsistencyError as exc:
         print(f"README self-consistency check FAILED: {exc}", file=sys.stderr)
