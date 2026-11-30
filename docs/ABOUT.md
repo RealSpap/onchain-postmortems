@@ -2,6 +2,8 @@
 
 Moved here from the README so that its first screen stays short.
 
+The counts and amounts on this page match `data/incidents.json` (read at 17:14Z on 30 November 2026).
+
 ## What this repository is
 
 Forensic reconstructions done on-chain. Each entry rebuilds the exploit
