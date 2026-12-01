@@ -2,13 +2,13 @@
 
 Moved here from the README so that its first screen stays short.
 
-The counts and amounts on this page match `data/incidents.json` (read at 17:14Z on 30 November 2026).
+The counts and amounts on this page match `data/incidents.json` (read at 20:09Z on 1 December 2026).
 
 ## What this repository is
 
-Forensic reconstructions done on-chain. Each entry rebuilds the exploit
+Forensic reconstructions done on-chain. 71 of the 72 entries rebuild the exploit
 from raw chain data (`eth_getLogs`, decoded transaction receipts,
-`eth_call` reads) rather than from press summaries. When press or
+`eth_call` reads) rather than from press summaries (the exception is tectonic-cronos: per Cronos's report the chain was rolled back past that attack). When press or
 DefiLlama gets a number, scope, or label wrong, this repo shows the
 on-chain proof; when a dollar figure could not be recomputed, the Index
 says so and marks it †.
@@ -57,6 +57,7 @@ One file per month, published once the month closes: headline loss
 total, breakdown by root-cause technique, the three biggest incidents,
 and a full linked table.
 
+- [November 2026](../digests/2026-11.md): no incident dated November, 72 incidents in the dataset
 - [October 2026](../digests/2026-10.md): 6 incidents, at least $1.1M
 - [September 2026](../digests/2026-09.md): 26 incidents, at least $190.0M
 - [August 2026](../digests/2026-08.md): first edition, 26 incidents, at least $48.9M
