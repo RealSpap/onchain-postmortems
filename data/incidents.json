@@ -3,6 +3,20 @@
  "license": "MIT",
  "incidents": [
   {
+   "slug": "proxy-upgrade-and-token-sale",
+   "protocol": "Proxy upgrade and token sale",
+   "date": "2026-11-27",
+   "loss_usd": 60341,
+   "floor": false,
+   "approximate": true,
+   "sourced": false,
+   "chain": "Ethereum",
+   "category": "Key-Compromise",
+   "mechanism": "A proxy was upgraded by a plain account and its tokens were sold three minutes later",
+   "url": "https://github.com/RealSpap/onchain-postmortems/tree/main/incidents/proxy-upgrade-and-token-sale/",
+   "note": "Amount read from the swap transaction, not independently sourced: 201,272,090.2263 tokens sold for 60,340.589888 USDC in transaction 0x6ea4e2fe6ebfbdeca917d9c3a349055a65ded207c794e59bd6e597fa384992a7 at block 26,506,402 (`proxy-upgrade-and-token-sale/preuves/resultats_reconstruction_2026-12-05.txt:12`). The figure is rounded to the dollar and marked approximate; the entry does not recompute a dollar value beyond that swap. See `proxy-upgrade-and-token-sale/README.md`."
+  },
+  {
    "slug": "makerdao-eth-a-dormant-keeper-drain",
    "protocol": "MakerDAO ETH-A dormant keeper",
    "date": "2026-10-06",

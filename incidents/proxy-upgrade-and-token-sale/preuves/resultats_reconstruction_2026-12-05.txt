@@ -1,0 +1,21 @@
+proxy-upgrade-and-token-sale reconstruction, read at 2026-12-05 17:06:15 Z
+CHECK 1  PASS  tx 0x095517…d913 at block 26506387 (2026-11-27 11:57:11 UTC): the sender calls the proxy with upgradeToAndCall (0x4f1ef286), status 1
+         from 0xbcd29657cf7bbb85cbd4126e4d439dd63e983926 to 0xb562c02e69011b35da88afadfb7daaf44b552cb9 selector 0x4f1ef286 ; stamps {'noeud1': '2026-11-27 11:57:11', 'noeud2': '2026-11-27 11:57:11'}
+CHECK 2  PASS  the same transaction emits Upgraded(0x344c…ed1d) and a Transfer of 201,049,927.164872 ATOS from the proxy to 0x5347…d853
+         Upgraded ['0x344cc8cb48efb898099bf3172cbf2617f983ed1d'] ; transfers [('0xb562c02e69011b35da88afadfb7daaf44b552cb9', '0x5347eb180688ac203890f9e3ea49638ad8ecd853', 201049927164872467838143983)]
+CHECK 3  PASS  the EIP-1967 admin slot of the proxy is zero before and after the upgrade (block 26506386 and 26506387)
+         {'noeud1': '0x0000000000000000000000000000000000000000000000000000000000000000', 'noeud2': '0x0000000000000000000000000000000000000000000000000000000000000000'} ; {'noeud1': '0x0000000000000000000000000000000000000000000000000000000000000000', 'noeud2': '0x0000000000000000000000000000000000000000000000000000000000000000'}
+CHECK 4  PASS  the implementation slot goes from 0xb94a…2445 to 0x344c…ed1d at block 26506387
+         {'noeud1': '0x000000000000000000000000b94a7328efb4ee125036822df08a53d87be32445', 'noeud2': '0x000000000000000000000000b94a7328efb4ee125036822df08a53d87be32445'} ; {'noeud1': '0x000000000000000000000000344cc8cb48efb898099bf3172cbf2617f983ed1d', 'noeud2': '0x000000000000000000000000344cc8cb48efb898099bf3172cbf2617f983ed1d'}
+CHECK 5  PASS  the sender has no code at block 26506386
+         {'noeud1': '0x', 'noeud2': '0x'}
+CHECK 6  PASS  tx 0x6ea4e2…92a7 at block 26506402 (2026-11-27 12:00:11 UTC): 0x5347…d853 sends 201,272,090.2263 ATOS to the KyberSwap router and receives 60,340.589888 USDC
+         USDC received [60340589888] ; ATOS out of the sink [('0x5347eb180688ac203890f9e3ea49638ad8ecd853', '0x8f10b468b06c6fd214b65f87778827f7d113f996', 201272090226328605746752201)]
+CHECK 7  PASS  tx 0xa9a6c4…4ac5 at block 26509374 (2026-11-27 21:55:35 UTC): the sender calls itself (0xe9ae5c53), 3 RoleGranted and 2 RoleRevoked events
+         granted to ['0x629079dc984ed217cda966014d956b71ae5cfddf', '0x8512337a29e897ba4b9ea7d5f9f5873bf9999766'] ; revoked from ['0xbcd29657cf7bbb85cbd4126e4d439dd63e983926']
+CHECK 8  PASS  at block 26509374 the implementation slot reads 0xb94a…2445 again, with no Upgraded event after block 26506387 (witness: the same filter returns the one event at block 26506387)
+         slot at 26509374 {'noeud1': '0x000000000000000000000000b94a7328efb4ee125036822df08a53d87be32445', 'noeud2': '0x000000000000000000000000b94a7328efb4ee125036822df08a53d87be32445'} ; slot at 26509373 {'noeud1': '0x000000000000000000000000344cc8cb48efb898099bf3172cbf2617f983ed1d', 'noeud2': '0x000000000000000000000000344cc8cb48efb898099bf3172cbf2617f983ed1d'} ; witness {'noeud1': 1, 'noeud2': 1} ; later events {'noeud1': [], 'noeud2': []}
+CHECK 9  PASS  the sender account has no code at blocks 26506386, 26506387 and 26509373, then 23 bytes of code (0xef0100 plus an address, an EIP-7702 delegation) at block 26509374 and at the latest block
+         avant {'noeud1': '0x', 'noeud2': '0x'} ; pendant {'noeud1': '0x', 'noeud2': '0x'} ; apres {'noeud1': '0x', 'noeud2': '0x'} ; au bloc {'noeud1': '0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b', 'noeud2': '0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b'} ; dernier {'noeud1': '0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b', 'noeud2': '0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b'}
+
+9 checks passed, 0 failed
