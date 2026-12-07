@@ -31,7 +31,7 @@ This is research for defenders. Each entry rebuilds a past incident from public 
 | Cumulative loss | About $954.4M across the 73 incidents ($954,381,889 exactly, sum of the figures in the index); $617,413,731 of it independently recomputed, the rest (marked † in the index) sourced from the protocol, press or DefiLlama. At least one entry is a known floor, so the real total is higher. |
 | Corrections made | 38 rows for 36 entries correct, reconcile, or newly surface a press or DefiLlama figure, label, date, or classification (26 corrections, 9 reconciliations, 3 discoveries not previously priced by DefiLlama at all); 3 of the 26 correction rows correct this repository's own earlier text, not the press or DefiLlama. See [Corrections to press and DefiLlama](CORRECTIONS.md). |
 | Machine-readable data | [`data/incidents.json`](data/incidents.json) and [`data/incidents.csv`](data/incidents.csv), one row per incident, regenerated from INDEX.md; cite via [`CITATION.cff`](CITATION.cff) |
-| License | MIT across all 72 entries, single author (RealSpap, 2026) |
+| License | MIT across all 73 entries, single author (RealSpap, 2026) |
 
 ## By type of control failure
 

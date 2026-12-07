@@ -19,7 +19,7 @@ A research repository is only as good as its corrections. [CORRECTIONS.md](../CO
 
 ## The 5 biggest losses
 
-Full history is 72 incidents across 8 months with an incident; these are the largest, by
+Full history is 73 incidents across 9 months with an incident; these are the largest, by
 loss. Full table, sortable by month: [INDEX.md](../INDEX.md).
 
 | Protocol | Loss ($) | Chain | Mechanism | Link |
